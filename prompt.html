@@ -17,6 +17,15 @@
         If so, can you give me further guidelines how they should be structured?
     </p>
 
+    <p>
+        You kind of read my mind. I already felt that for sending publishing events and I think also
+        sending commands I should implement transactional outbox.
+        But here I want it to be "transparent" o the service that is sending a command. I mean
+        that the service should only care about sending the event through Camel API, and
+        the actual transactional outbox is embedded in Camel routing, possibly persisting to Postgres on the way,
+        and later retrieved through SQL polling for sending to the receiver.
+        Is it doable? Can you describe how to implement it?
+    </p>
 
 
 </body>
