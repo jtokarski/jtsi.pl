@@ -27,6 +27,22 @@
         Is it doable? Can you describe how to implement it?
     </p>
 
+    <p>
+        Consider he following problem.
+
+        Given a Java/Spring application witch some @Scheduled service methods with cron expression specified.
+        It works fine as long as there is just one instance of the application, but concerning when
+        multiple containers come into play. My concern is that for some scheduled actions I would like
+        it to executed by single application instance exclusively.
+        Correct me if I'm wrong, but I think the Quartz library did have some mechanism of task reservation
+        based on markers in SQL database table rows.
+        I don't want to use Quartz, I would like to implement such mechanism internally.
+        Can you help me design the database table schema to handle such task reservations?
+        Please ignore for now other technical concerns - just help me with data modeling.
+    </p>
+
+
+
 
 </body>
 </html>
